@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MK Flappy Bird</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<h1 class="title">MK FLAPPY BIRD</h1>
+
+<div class="scoreboard">
+  <div><span class="label">Score:</span> <span id="score">0</span></div>
+  <div><span class="label">High Score:</span> <span id="highScore">0</span></div>
+</div>
+
+<div class="game-container">
+  <canvas id="gameCanvas"></canvas>
+</div>
+
+<div id="gameOverOverlay" class="overlay hidden">
+  <h2>GAME OVER</h2>
+  <button id="restartBtn">Restart</button>
+</div>
+
+<audio id="flapSound" src="flap.mp3" preload="auto"></audio>
+<audio id="gameOverSound" src="gameover.mp3" preload="auto"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
